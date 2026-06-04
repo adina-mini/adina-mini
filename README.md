@@ -3,7 +3,7 @@
 # Hey, I'm Adina Rehman 👋
 ### AI Automation Engineer · n8n · RAG Pipelines · OpenAI APIs
 
-*Building agentic systems that actually ship — not just toy demos.*
+*Building agentic systems *
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-adina--portfolio.vercel.app-black?style=flat-square&logo=vercel)](https://adina-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-adina--rehman--z-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/adina-rehman-z)
