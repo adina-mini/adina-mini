@@ -54,14 +54,6 @@ I build **agentic systems**, **RAG pipelines**, and **automation workflows** tha
 
 ---
 
-## Currently
-
-- BS Artificial Intelligence @ Govt. Sadiq College Women University, Bahawalpur
-- Open to **AI/ML internships · Remote**
-
----
-
-<div align="center">
 
 **Let's build something.** → [adinarehman018@gmail.com](mailto:adinarehman018@gmail.com)
 
